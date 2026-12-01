@@ -43,21 +43,3 @@ A murder during a masquerade ball in a Venetian palace, with 14 pieces of eviden
 | Media hosting | Cloudinary and external hosting |
 | Deployment | Netlify (frontend) |
 
-## Color Palette
-
-| Color | Hex |
-|-------|-----|
-| ![](https://img.shields.io/badge/%20%20%20%20%20%20%20%20-3C2F26?style=flat-square) | `#3C2F26` |
-| ![](https://img.shields.io/badge/%20%20%20%20%20%20%20%20-744C27?style=flat-square) | `#744C27` |
-| ![](https://img.shields.io/badge/%20%20%20%20%20%20%20%20-A7763E?style=flat-square) | `#A7763E` |
-| ![](https://img.shields.io/badge/%20%20%20%20%20%20%20%20-D3A766?style=flat-square) | `#D3A766` |
-| ![](https://img.shields.io/badge/%20%20%20%20%20%20%20%20-9E9178?style=flat-square) | `#9E9178` |
-| ![](https://img.shields.io/badge/%20%20%20%20%20%20%20%20-BDC3B3?style=flat-square) | `#BDC3B3` |
-| ![](https://img.shields.io/badge/%20%20%20%20%20%20%20%20-58695E?style=flat-square) | `#58695E` |
-| ![](https://img.shields.io/badge/%20%20%20%20%20%20%20%20-F1F0EA?style=flat-square) | `#F1F0EA` |
-
-## Authors
-
-- Nairi Mohammed Yassine
-- Aloui Ahmed Khalil
-- Ben Boubaker Sabri
